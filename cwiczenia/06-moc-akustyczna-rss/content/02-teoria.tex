@@ -1,2 +1,25 @@
-\section{Podstawy metody porównawczej}
-\todo{Opisać porównanie poziomów maszyny i RSS, energetyczne uśrednianie, korekcje tła i sumowanie pasm po korekcji A. Podać warunki stosowania metody.}
+\section{Metoda pomiarowa}
+W metodzie porównawczej moc badanego źródła wyznacza się z różnicy
+poziomów ciśnienia maszyny i RSS w tym samym paśmie i porównywalnym
+środowisku akustycznym. Dla każdego punktu i pasma odejmuje się energię tła:
+\begin{align}
+\Delta L_{i,f}&=L'_{p,i,f}-L_{B,f},\\
+K_{1,i,f}&=-10\lg(1-10^{-0.1\Delta L_{i,f}}),\\
+L_{p,i,f}&=L'_{p,i,f}-K_{1,i,f}.
+\end{align}
+Korekcję zastosowano osobno dla odkurzacza i RSS. Przy
+$\Delta L<\qty{3}{\decibel}$ pasmo oznaczono jako niewiarygodne;
+dla $\Delta L\leq0$ nie obliczano skorygowanego poziomu.
+Dla pozostałych wyników użyto dokładnego odejmowania energii tła,
+również przy małych wartościach poprawki.
+\begin{align}
+\overline L_{p,f}&=10\lg\left(\frac{1}{n}\sum_i10^{0.1L_{p,i,f}}\right),\\
+L_{W,f}&=L_{W,\mathrm{RSS},f}-\overline L_{p,\mathrm{RSS},f}
++\overline L_{p,\mathrm{maszyna},f},\\
+L_{WA,\mathrm{F}}&=10\lg\sum_{f\in\mathrm{F}}10^{0.1(L_{W,f}+A_f)}.
+\end{align}
+Wynik sumaryczny podano dla wspólnego zakresu
+$\mathrm{F}=125$ Hz--16 kHz. Nie zastępowano różnicy widm prostą różnicą
+szerokopasmowych poziomów A. Metoda odpowiada zasadzie porównania
+opisanej w PN-EN ISO 3747:2011; nie deklarowano pełnej zgodności normowej
+bez udokumentowania wszystkich warunków stanowiska.

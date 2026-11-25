@@ -1,2 +1,58 @@
-\section{Wyniki i obliczenia}
-\todo{Wstawić poziomy tła, maszyny i RSS w pasmach oktawowych oraz poziomy mocy RSS ze świadectwa. Obliczyć korekcje tła osobno dla obu źródeł, średnie energetyczne, pasmowe poziomy mocy maszyny i LWA. Przygotować tabelę wyników pasmowych do wykorzystania w ćwiczeniu 7.}
+\section{Wyniki pomiarów i obliczeń}
+\subsection{Tło i wiarygodność pasm}
+\begin{table}[H]\centering\small
+\caption{Poziomy tła w oktawach, bez korekcji częstotliwościowej (dB).}
+\begin{tabular}{@{}r r r r@{}}\toprule
+$f$ (Hz) & P368: środek & P414: ściana & P413: róg\\\midrule
+\input{generated/background}
+\end{tabular}\end{table}
+Pasma 31,5 i 63 Hz nie spełniają kryterium odstępu od tła we wszystkich
+wariantach. Nie wykorzystano ich do wspólnego porównania sumarycznego A.
+Wynik dla 63 Hz w rogu można obliczyć, lecz nie włączano go do sumy,
+aby zachować identyczny zakres częstotliwości dla wszystkich ustawień.
+Tło szerokopasmowe A jest znacznie niższe od poziomu źródeł, ale nie
+zapewnia to wystarczającego odstępu w każdym paśmie.
+\subsection{Poziomy mocy w pasmach oktawowych}
+\begin{table}[H]\centering\small
+\caption{Wyznaczone $L_W$ w dB re 1 pW; kreska oznacza niewiarygodny wynik z powodu tła.}
+\begin{tabular}{@{}r r r r r r@{}}\toprule
+$f$ (Hz) & Środek 1 & Środek 2 & Środek 3 & Ściana & Róg\\\midrule
+\input{generated/bands}
+\end{tabular}\end{table}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{semilogxaxis}[width=0.9\linewidth,height=6cm,
+xlabel={$f$ (Hz)},ylabel={$L_W$ (dB re 1 pW)},
+xtick={125,250,500,1000,2000,4000,8000,16000},
+xticklabels={125,250,500,1k,2k,4k,8k,16k},grid=major,
+legend style={font=\small,at={(0.5,1.03)},anchor=south,legend columns=3}]
+\addplot[accent,mark=*] table[x=frequency_Hz,y=centre,col sep=comma]{data/processed/power-spectrum.csv};
+\addlegendentry{Środek (3 serie)}
+\addplot[black,mark=square*] table[x=frequency_Hz,y=wall,col sep=comma]{data/processed/power-spectrum.csv};
+\addlegendentry{Ściana}
+\addplot[orange!80!black,mark=triangle*] table[x=frequency_Hz,y=corner,col sep=comma]{data/processed/power-spectrum.csv};
+\addlegendentry{Róg}
+\end{semilogxaxis}
+\end{tikzpicture}
+\caption{Porównanie widm mocy we wspólnym zakresie. Dla środka uśredniono energetycznie wyniki trzech serii.}
+\end{figure}
+\subsection{Wyniki sumaryczne i porównanie ustawień}
+\begin{table}[H]\centering\small
+\caption{Średnie zmierzone poziomy A oraz moc A obliczona z oktaw 125 Hz--16 kHz.}
+\begin{tabular}{@{}l c r r r@{}}\toprule
+Wariant & $n$ & $\overline L_{A,\mathrm{odk}}$ & $\overline L_{A,\mathrm{RSS}}$ & $L_{WA,\mathrm{F}}$\\
+ & & \multicolumn{3}{c}{dB}\\\midrule
+\input{generated/summary}
+\end{tabular}\end{table}
+Poziomy A w dwóch środkowych kolumnach służą kontroli danych wejściowych;
+nie są podstawą pasmowej metody porównawczej. Trzy wyniki na środku różnią
+się o około 0,04 dB. Przy ścianie i w rogu uzyskano nieco większe
+oszacowania niż na środku, jednak różnice są mniejsze niż 0,5 dB.
+Nie oznacza to statystycznie istotnej zmiany emisji źródła.
+
+Pełne poziomy oktawowe dla każdego punktu, poprawki tła oraz wartości
+pasmowe mocy zapisano w tabelach danych towarzyszących obliczeniom.
+Wynik $L_{WA,\mathrm{F}}$ jest sumą w zadeklarowanym zakresie, a nie
+pełnopasmowym poziomem mocy A. Nie oszacowano brakującej energii
+niewiarygodnych pasm przez ekstrapolację.

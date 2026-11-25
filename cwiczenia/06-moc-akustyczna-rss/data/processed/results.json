@@ -1,0 +1,701 @@
+[
+  {
+    "series": "Środek 1",
+    "background_file": "P368",
+    "machine_files": [
+      374,
+      375,
+      376,
+      377,
+      378
+    ],
+    "rss_files": [
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "bands": [
+      {
+        "frequency_Hz": 31.5,
+        "LW_RSS_dB": 71.3,
+        "A_correction_dB": -39.4,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 66.03928752218621,
+        "LW_dB": null,
+        "min_delta_dB": -2.0197874532784894,
+        "max_K1_dB": 8.264676249775807,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 63,
+        "LW_RSS_dB": 78.3,
+        "A_correction_dB": -26.2,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 70.3755679867703,
+        "LW_dB": null,
+        "min_delta_dB": -3.630227550528083,
+        "max_K1_dB": 5.7877098829342675,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 125,
+        "LW_RSS_dB": 81.3,
+        "A_correction_dB": -16.1,
+        "Lp_machine_dB": 60.99359074941586,
+        "Lp_RSS_dB": 74.08036973718005,
+        "LW_dB": 68.2132210122358,
+        "min_delta_dB": 5.773431041285306,
+        "max_K1_dB": 1.3350050403703293,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 250,
+        "LW_RSS_dB": 82.6,
+        "A_correction_dB": -8.6,
+        "Lp_machine_dB": 77.49012000910065,
+        "Lp_RSS_dB": 76.36765765749495,
+        "LW_dB": 83.7224623516057,
+        "min_delta_dB": 15.752009595826728,
+        "max_K1_dB": 0.11706401214900974,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 500,
+        "LW_RSS_dB": 83.3,
+        "A_correction_dB": -3.2,
+        "Lp_machine_dB": 72.82965744010679,
+        "Lp_RSS_dB": 76.7154302247812,
+        "LW_dB": 79.41422721532558,
+        "min_delta_dB": 18.90086168869321,
+        "max_K1_dB": 0.05630022267020493,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 1000,
+        "LW_RSS_dB": 84.7,
+        "A_correction_dB": 0,
+        "Lp_machine_dB": 74.78439311899372,
+        "Lp_RSS_dB": 79.02787229606645,
+        "LW_dB": 80.45652082292727,
+        "min_delta_dB": 23.411643647519583,
+        "max_K1_dB": 0.019843200875212085,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 2000,
+        "LW_RSS_dB": 87.2,
+        "A_correction_dB": 1.2,
+        "Lp_machine_dB": 77.41224972990832,
+        "Lp_RSS_dB": 81.83860544880943,
+        "LW_dB": 82.7736442810989,
+        "min_delta_dB": 28.8344145134716,
+        "max_K1_dB": 0.005683645878795072,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 4000,
+        "LW_RSS_dB": 87.8,
+        "A_correction_dB": 1,
+        "Lp_machine_dB": 77.35595863010651,
+        "Lp_RSS_dB": 82.789543078262,
+        "LW_dB": 82.36641555184451,
+        "min_delta_dB": 33.29246035849954,
+        "max_K1_dB": 0.002035354394478869,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 8000,
+        "LW_RSS_dB": 83.5,
+        "A_correction_dB": -1.1,
+        "Lp_machine_dB": 71.83746675622697,
+        "Lp_RSS_dB": 78.85161809990754,
+        "LW_dB": 76.48584865631943,
+        "min_delta_dB": 40.2679215052116,
+        "max_K1_dB": 0.0004083312114442398,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 16000,
+        "LW_RSS_dB": 76.8,
+        "A_correction_dB": -6.6,
+        "Lp_machine_dB": 63.0433166109578,
+        "Lp_RSS_dB": 70.57056474175761,
+        "LW_dB": 69.27275186920019,
+        "min_delta_dB": 38.816485830134525,
+        "max_K1_dB": 0.0005703799449865717,
+        "valid": true
+      }
+    ],
+    "LWA_valid_bands_dB": 88.38073464861321,
+    "valid_frequencies": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000
+    ]
+  },
+  {
+    "series": "Środek 2",
+    "background_file": "P368",
+    "machine_files": [
+      379,
+      380,
+      381,
+      382,
+      383
+    ],
+    "rss_files": [
+      389,
+      390,
+      391,
+      392,
+      393
+    ],
+    "bands": [
+      {
+        "frequency_Hz": 31.5,
+        "LW_RSS_dB": 71.3,
+        "A_correction_dB": -39.4,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 66.33204426027454,
+        "LW_dB": null,
+        "min_delta_dB": -3.212268722389659,
+        "max_K1_dB": 5.739517530015781,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 63,
+        "LW_RSS_dB": 78.3,
+        "A_correction_dB": -26.2,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 70.24314528606257,
+        "LW_dB": null,
+        "min_delta_dB": -3.6877818034999166,
+        "max_K1_dB": 4.45785699399207,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 125,
+        "LW_RSS_dB": 81.3,
+        "A_correction_dB": -16.1,
+        "Lp_machine_dB": 60.508721524026456,
+        "Lp_RSS_dB": 73.9578500880103,
+        "LW_dB": 67.85087143601615,
+        "min_delta_dB": 5.694591335053367,
+        "max_K1_dB": 1.363731750343561,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 250,
+        "LW_RSS_dB": 82.6,
+        "A_correction_dB": -8.6,
+        "Lp_machine_dB": 73.67289342962957,
+        "Lp_RSS_dB": 76.47712842580887,
+        "LW_dB": 79.79576500382069,
+        "min_delta_dB": 16.513761730769524,
+        "max_K1_dB": 0.09801662678211148,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 500,
+        "LW_RSS_dB": 83.3,
+        "A_correction_dB": -3.2,
+        "Lp_machine_dB": 73.26715652083202,
+        "Lp_RSS_dB": 76.96603861771798,
+        "LW_dB": 79.60111790311403,
+        "min_delta_dB": 19.57497452216829,
+        "max_K1_dB": 0.04816068641289164,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 1000,
+        "LW_RSS_dB": 84.7,
+        "A_correction_dB": 0,
+        "Lp_machine_dB": 74.89763762855762,
+        "Lp_RSS_dB": 79.07349247195343,
+        "LW_dB": 80.52414515660419,
+        "min_delta_dB": 23.32808165230942,
+        "max_K1_dB": 0.020229597100393397,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 2000,
+        "LW_RSS_dB": 87.2,
+        "A_correction_dB": 1.2,
+        "Lp_machine_dB": 77.61197193067719,
+        "Lp_RSS_dB": 82.15353807468078,
+        "LW_dB": 82.6584338559964,
+        "min_delta_dB": 29.66077793605926,
+        "max_K1_dB": 0.0046983072222155945,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 4000,
+        "LW_RSS_dB": 87.8,
+        "A_correction_dB": 1,
+        "Lp_machine_dB": 77.75063868437081,
+        "Lp_RSS_dB": 82.93938147760228,
+        "LW_dB": 82.61125720676853,
+        "min_delta_dB": 34.96535958245279,
+        "max_K1_dB": 0.0013845784892257517,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 8000,
+        "LW_RSS_dB": 83.5,
+        "A_correction_dB": -1.1,
+        "Lp_machine_dB": 73.27184933287462,
+        "Lp_RSS_dB": 79.50429732632152,
+        "LW_dB": 77.2675520065531,
+        "min_delta_dB": 41.37832534535838,
+        "max_K1_dB": 0.00031620416556284083,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 16000,
+        "LW_RSS_dB": 76.8,
+        "A_correction_dB": -6.6,
+        "Lp_machine_dB": 63.50204978809211,
+        "Lp_RSS_dB": 71.71108154940346,
+        "LW_dB": 68.59096823868865,
+        "min_delta_dB": 39.89218741638642,
+        "max_K1_dB": 0.00044523349725412,
+        "valid": true
+      }
+    ],
+    "LWA_valid_bands_dB": 88.36059321819867,
+    "valid_frequencies": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000
+    ]
+  },
+  {
+    "series": "Środek 3",
+    "background_file": "P368",
+    "machine_files": [
+      384,
+      385,
+      386,
+      387,
+      388
+    ],
+    "rss_files": [
+      394,
+      395,
+      396,
+      397,
+      398
+    ],
+    "bands": [
+      {
+        "frequency_Hz": 31.5,
+        "LW_RSS_dB": 71.3,
+        "A_correction_dB": -39.4,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 65.98140078022082,
+        "LW_dB": null,
+        "min_delta_dB": -1.1439591780232803,
+        "max_K1_dB": 6.328381731184286,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 63,
+        "LW_RSS_dB": 78.3,
+        "A_correction_dB": -26.2,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 70.1179116395385,
+        "LW_dB": null,
+        "min_delta_dB": -1.4904388385886307,
+        "max_K1_dB": 5.678498711715502,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 125,
+        "LW_RSS_dB": 81.3,
+        "A_correction_dB": -16.1,
+        "Lp_machine_dB": 60.403955052463914,
+        "Lp_RSS_dB": 73.58093385983936,
+        "LW_dB": 68.12302119262455,
+        "min_delta_dB": 5.9209944643222485,
+        "max_K1_dB": 1.2831033892903843,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 250,
+        "LW_RSS_dB": 82.6,
+        "A_correction_dB": -8.6,
+        "Lp_machine_dB": 74.66239727497437,
+        "Lp_RSS_dB": 76.56665587702697,
+        "LW_dB": 80.69574139794739,
+        "min_delta_dB": 15.711470550263321,
+        "max_K1_dB": 0.1181769300678112,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 500,
+        "LW_RSS_dB": 83.3,
+        "A_correction_dB": -3.2,
+        "Lp_machine_dB": 73.04353373762964,
+        "Lp_RSS_dB": 77.17936428154763,
+        "LW_dB": 79.164169456082,
+        "min_delta_dB": 19.71765636509987,
+        "max_K1_dB": 0.04659575784998627,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 1000,
+        "LW_RSS_dB": 84.7,
+        "A_correction_dB": 0,
+        "Lp_machine_dB": 75.12351668338759,
+        "Lp_RSS_dB": 79.07474223899206,
+        "LW_dB": 80.74877444439554,
+        "min_delta_dB": 23.7919220217334,
+        "max_K1_dB": 0.018176095544225074,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 2000,
+        "LW_RSS_dB": 87.2,
+        "A_correction_dB": 1.2,
+        "Lp_machine_dB": 77.75417502555868,
+        "Lp_RSS_dB": 82.16939483905625,
+        "LW_dB": 82.78478018650243,
+        "min_delta_dB": 30.27609271051908,
+        "max_K1_dB": 0.00407735844304428,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 4000,
+        "LW_RSS_dB": 87.8,
+        "A_correction_dB": 1,
+        "Lp_machine_dB": 77.63722080265823,
+        "Lp_RSS_dB": 82.88493423277059,
+        "LW_dB": 82.55228656988764,
+        "min_delta_dB": 34.96175727301569,
+        "max_K1_dB": 0.0013857276047736357,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 8000,
+        "LW_RSS_dB": 83.5,
+        "A_correction_dB": -1.1,
+        "Lp_machine_dB": 72.8234655034588,
+        "Lp_RSS_dB": 79.32977862480472,
+        "LW_dB": 76.99368687865409,
+        "min_delta_dB": 41.400780205048775,
+        "max_K1_dB": 0.00031457341667563677,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 16000,
+        "LW_RSS_dB": 76.8,
+        "A_correction_dB": -6.6,
+        "Lp_machine_dB": 63.30942033844369,
+        "Lp_RSS_dB": 71.51203795603269,
+        "LW_dB": 68.597382382411,
+        "min_delta_dB": 39.80187329066659,
+        "max_K1_dB": 0.0004545898257980127,
+        "valid": true
+      }
+    ],
+    "LWA_valid_bands_dB": 88.40098171675074,
+    "valid_frequencies": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000
+    ]
+  },
+  {
+    "series": "Ściana",
+    "background_file": "P414",
+    "machine_files": [
+      399,
+      400,
+      401,
+      402
+    ],
+    "rss_files": [
+      403,
+      404,
+      405,
+      406
+    ],
+    "bands": [
+      {
+        "frequency_Hz": 31.5,
+        "LW_RSS_dB": 71.3,
+        "A_correction_dB": -39.4,
+        "Lp_machine_dB": 51.841748108117955,
+        "Lp_RSS_dB": 65.43592601552342,
+        "LW_dB": 57.70582209259453,
+        "min_delta_dB": 1.1264930676431746,
+        "max_K1_dB": 6.411636440651368,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 63,
+        "LW_RSS_dB": 78.3,
+        "A_correction_dB": -26.2,
+        "Lp_machine_dB": 54.18067749039714,
+        "Lp_RSS_dB": 70.82303265060504,
+        "LW_dB": 61.65764483979209,
+        "min_delta_dB": 0.8973868819667743,
+        "max_K1_dB": 7.289015970754247,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 125,
+        "LW_RSS_dB": 81.3,
+        "A_correction_dB": -16.1,
+        "Lp_machine_dB": 64.11151593550355,
+        "Lp_RSS_dB": 76.8169796959894,
+        "LW_dB": 68.59453623951414,
+        "min_delta_dB": 11.911205927814699,
+        "max_K1_dB": 0.28909342196583443,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 250,
+        "LW_RSS_dB": 82.6,
+        "A_correction_dB": -8.6,
+        "Lp_machine_dB": 82.24188059139706,
+        "Lp_RSS_dB": 79.56529415282431,
+        "LW_dB": 85.27658643857275,
+        "min_delta_dB": 22.866292266942665,
+        "max_K1_dB": 0.022505043195492135,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 500,
+        "LW_RSS_dB": 83.3,
+        "A_correction_dB": -3.2,
+        "Lp_machine_dB": 76.08536944928247,
+        "Lp_RSS_dB": 78.7221565371261,
+        "LW_dB": 80.66321291215637,
+        "min_delta_dB": 22.32714492177515,
+        "max_K1_dB": 0.025488461319945394,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 1000,
+        "LW_RSS_dB": 84.7,
+        "A_correction_dB": 0,
+        "Lp_machine_dB": 77.6145815634975,
+        "Lp_RSS_dB": 80.49259601354917,
+        "LW_dB": 81.82198554994832,
+        "min_delta_dB": 25.477652724917398,
+        "max_K1_dB": 0.012320687079836239,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 2000,
+        "LW_RSS_dB": 87.2,
+        "A_correction_dB": 1.2,
+        "Lp_machine_dB": 79.20223999270544,
+        "Lp_RSS_dB": 83.20274040119772,
+        "LW_dB": 83.19949959150773,
+        "min_delta_dB": 33.01607331818679,
+        "max_K1_dB": 0.0021691292536022097,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 4000,
+        "LW_RSS_dB": 87.8,
+        "A_correction_dB": 1,
+        "Lp_machine_dB": 78.31953686965866,
+        "Lp_RSS_dB": 83.94685117481075,
+        "LW_dB": 82.17268569484791,
+        "min_delta_dB": 36.72966132692058,
+        "max_K1_dB": 0.0009222831876912058,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 8000,
+        "LW_RSS_dB": 83.5,
+        "A_correction_dB": -1.1,
+        "Lp_machine_dB": 73.48746027891453,
+        "Lp_RSS_dB": 80.94606179328284,
+        "LW_dB": 76.04139848563169,
+        "min_delta_dB": 43.40677656835098,
+        "max_K1_dB": 0.0001982058939418059,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 16000,
+        "LW_RSS_dB": 76.8,
+        "A_correction_dB": -6.6,
+        "Lp_machine_dB": 64.76457193339161,
+        "Lp_RSS_dB": 73.26720852822837,
+        "LW_dB": 68.29736340516324,
+        "min_delta_dB": 41.52653239306622,
+        "max_K1_dB": 0.0003055950755840109,
+        "valid": true
+      }
+    ],
+    "LWA_valid_bands_dB": 88.86643955476389,
+    "valid_frequencies": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000
+    ]
+  },
+  {
+    "series": "Róg",
+    "background_file": "P413",
+    "machine_files": [
+      407,
+      408,
+      409
+    ],
+    "rss_files": [
+      410,
+      411,
+      412
+    ],
+    "bands": [
+      {
+        "frequency_Hz": 31.5,
+        "LW_RSS_dB": 71.3,
+        "A_correction_dB": -39.4,
+        "Lp_machine_dB": null,
+        "Lp_RSS_dB": 60.8475214485934,
+        "LW_dB": null,
+        "min_delta_dB": -1.3058055593714357,
+        "max_K1_dB": 3.4490883220780066,
+        "valid": false
+      },
+      {
+        "frequency_Hz": 63,
+        "LW_RSS_dB": 78.3,
+        "A_correction_dB": -26.2,
+        "Lp_machine_dB": 53.88000965178872,
+        "Lp_RSS_dB": 70.32426947416516,
+        "LW_dB": 61.85574017762355,
+        "min_delta_dB": 4.807014886108057,
+        "max_K1_dB": 1.7431214963992983,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 125,
+        "LW_RSS_dB": 81.3,
+        "A_correction_dB": -16.1,
+        "Lp_machine_dB": 66.95480451400306,
+        "Lp_RSS_dB": 77.20707301994705,
+        "LW_dB": 71.04773149405601,
+        "min_delta_dB": 10.520696889268883,
+        "max_K1_dB": 0.4033928101381729,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 250,
+        "LW_RSS_dB": 82.6,
+        "A_correction_dB": -8.6,
+        "Lp_machine_dB": 83.00839450713016,
+        "Lp_RSS_dB": 81.81438691765126,
+        "LW_dB": 83.7940075894789,
+        "min_delta_dB": 23.776119950584437,
+        "max_K1_dB": 0.018242490193805895,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 500,
+        "LW_RSS_dB": 83.3,
+        "A_correction_dB": -3.2,
+        "Lp_machine_dB": 76.36869634258254,
+        "Lp_RSS_dB": 80.8533013903145,
+        "LW_dB": 78.81539495226804,
+        "min_delta_dB": 24.368857280999144,
+        "max_K1_dB": 0.015910868402529733,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 1000,
+        "LW_RSS_dB": 84.7,
+        "A_correction_dB": 0,
+        "Lp_machine_dB": 79.73028894580116,
+        "Lp_RSS_dB": 81.47514666095391,
+        "LW_dB": 82.95514228484726,
+        "min_delta_dB": 28.89434095538546,
+        "max_K1_dB": 0.00560570799091493,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 2000,
+        "LW_RSS_dB": 87.2,
+        "A_correction_dB": 1.2,
+        "Lp_machine_dB": 79.67973020657487,
+        "Lp_RSS_dB": 83.74585917545713,
+        "LW_dB": 83.13387103111775,
+        "min_delta_dB": 34.098019162644015,
+        "max_K1_dB": 0.00169070145873417,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 4000,
+        "LW_RSS_dB": 87.8,
+        "A_correction_dB": 1,
+        "Lp_machine_dB": 78.69771711523656,
+        "Lp_RSS_dB": 85.13157519768961,
+        "LW_dB": 81.36614191754694,
+        "min_delta_dB": 37.89322140452319,
+        "max_K1_dB": 0.0007055006941624544,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 8000,
+        "LW_RSS_dB": 83.5,
+        "A_correction_dB": -1.1,
+        "Lp_machine_dB": 73.21088341404254,
+        "Lp_RSS_dB": 82.07922037788414,
+        "LW_dB": 74.6316630361584,
+        "min_delta_dB": 43.57909225378728,
+        "max_K1_dB": 0.00019049545161636513,
+        "valid": true
+      },
+      {
+        "frequency_Hz": 16000,
+        "LW_RSS_dB": 76.8,
+        "A_correction_dB": -6.6,
+        "Lp_machine_dB": 65.22730490591441,
+        "Lp_RSS_dB": 74.45366411299575,
+        "LW_dB": 67.57364079291865,
+        "min_delta_dB": 43.17772535116653,
+        "max_K1_dB": 0.0002089403044356852,
+        "valid": true
+      }
+    ],
+    "LWA_valid_bands_dB": 88.66161056368797,
+    "valid_frequencies": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000
+    ]
+  }
+]

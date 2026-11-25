@@ -1,2 +1,31 @@
 \section{Źródła, aparatura i stanowisko}
-\todo{Opisać maszynę i jej warunki pracy, pomieszczenie, położenia źródeł i mikrofonów. RSS: Norsonic Nor278, numer seryjny 2784689, świadectwo CAL 022-2026-22152. Potwierdzić zgodność urządzenia użytego na zajęciach. Uzupełnić tor pomiarowy i kalibrację.}
+Badanym źródłem był odkurzacz. Jako źródło odniesienia przyjęto RSS
+określane w notatkach jako NSS. Dane wzorcowania pochodzą ze świadectwa
+Norsonic CAL 022-2026-22152 dla Nor278, numer seryjny 2784689,
+z dnia 2 lipca 2026 r. (pomiary wzorcujące: 30 czerwca 2026 r.)
+\autocite{rssCert}. Przypisanie tego świadectwa do użytego urządzenia
+stanowi podstawę obliczeń.
+
+Rejestracje wykonano miernikiem SVAN 971. Pliki zawierają profile A, C i Z,
+widma tercjowe bez korekcji częstotliwościowej oraz 20-sekundowe pomiary
+z zapisem co 1 s. Zweryfikowano strukturę plików, liczbę rekordów, brak
+flag przeciążenia oraz zgodność wyników zbiorczych z zapisem sekundowym
+w granicy \qty{0.021}{\decibel}. Poszerzenie tolerancji względem
+rozdzielczości jednej wartości uwzględnia niezależne zaokrąglenia zapisu.
+Nagłówek odnotowuje korekcję kalibracyjną \qty{2.47}{\decibel}; nie dodawano
+jej ponownie do zapisanych wyników. Brak potwierdzonego sprawdzenia po serii.
+Nie przenoszono aparatury laboratorium wzorcującego ze świadectwa RSS
+jako aparatury użytej na zajęciach.
+
+Punkty opisano nazwami kierunków: drzwi, paleta, apteczka, tył sali i góra.
+Dla środka zastosowano pięć punktów, przy ścianie cztery, a w rogu trzy.
+Nie odtworzono zmierzonych współrzędnych ani odległości od źródła.
+Wzajemna zgodność punktów odkurzacza i RSS wynika z ich przypisania
+w protokole. Brak danych o temperaturze, ciśnieniu i prędkości obrotowej
+RSS w dniu zajęć ogranicza ocenę zgodności z warunkami wzorcowania.
+\begin{table}[htbp]\centering\small
+\caption{Oktawowe poziomy mocy RSS ze świadectwa i zastosowane poprawki A.}
+\begin{tabular}{@{}r r r@{}}\toprule
+$f$ (Hz) & $L_{W,\mathrm{RSS}}$ (dB re 1 pW) & $A_f$ (dB)\\\midrule
+\input{generated/certificate}
+\end{tabular}\end{table}
